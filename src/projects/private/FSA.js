@@ -3,7 +3,8 @@ import FSAOne from "../../img/FrontendAssessment/initial.png";
 import FSATwo from "../../img/FrontendAssessment/nameSearch.png";
 import FSAThree from "../../img/FrontendAssessment/tagSearch.png";
 import FSAFour from "../../img/FrontendAssessment/nameTagSearch.png";
-import { techNetlify, techReact, techHTML, techCSS } from "../../technologies/technologies";
+// import { techNetlify, techReact, techHTML, techCSS } from "../../technologies/technologies";
+import { techReact, techHTML, techCSS } from "../../technologies/technologies";
 
 const name = "Student Search";
 const appType = "React Integration Assignment";
@@ -32,7 +33,7 @@ const FSA = new Project(
     "",
     // "https://github.com/JacobMarq/hatchways-frontend-assessment",
     "https://students-assessments.netlify.app/",
-    [techNetlify, techReact, techHTML, techCSS],
+    [techReact, techHTML, techCSS],
     "",
     "N",
     "Y"

@@ -13,10 +13,12 @@ import Ibmdb2PNG from '../img/Icons/ibm.png';
 import JavaPNG from '../img/Icons/java.png';
 import LaravelPNG from '../img/Icons/laravel.png';
 import MysqlPNG from '../img/Icons/mysql.png';
-import NetlifyPNG from '../img/Icons/netlify.png';
+// import NetlifyPNG from '../img/Icons/netlify.png';
 import PhpPNG from '../img/Icons/php.png';
 import TypeScriptPNG from '../img/Icons/typescript.png';
-import AdobeIllustratorPNG from '../img/Icons/adobeIllustrator.png' 
+// import AdobeIllustratorPNG from '../img/Icons/adobeIllustrator.png' 
+import SpringbootPNG from '../img/Icons/springboot.png';
+import CSharpPNG from '../img/Icons/csharp.png';
 
 const toolsRaw = [
     // { identifier: "Rails", image: RailsPNG },
@@ -32,11 +34,13 @@ const toolsRaw = [
     { identifier: "Java", image: JavaPNG },
     { identifier: "Laravel", image: LaravelPNG },
     { identifier: "MySQL", image: MysqlPNG },
-    { identifier: "Netlify", image: NetlifyPNG },
+    // { identifier: "Netlify", image: NetlifyPNG },
     { identifier: "PHP", image: PhpPNG },
     { identifier: "TypeScript", image: TypeScriptPNG },
     { identifier: "React Native", image: ReactjsPNG },
-    { identifier: "Adobe Illustrator", image: AdobeIllustratorPNG },
+    // { identifier: "Adobe Illustrator", image: AdobeIllustratorPNG },
+    { identifier: "Springboot", image: SpringbootPNG },
+    { identifier: "C#", image: CSharpPNG },
 ];
 
 // Export Compiled List
@@ -59,9 +63,11 @@ export const [
     techJava,
     techLaravel,
     techMySQL,
-    techNetlify,
+    // techNetlify,
     techPHP,
     techTypeScript,
     techReactNative,
-    techAdobeIllustrator,
+    // techAdobeIllustrator,
+    techSpringboot,
+    techCSharp,
 ] = technologiesList;

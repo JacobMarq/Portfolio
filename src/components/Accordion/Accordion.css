@@ -1,3 +1,16 @@
+@media only screen and (min-width: 800px){
+    .accordion-subtitle {
+        width: 75%;
+    }
+}
+
+@media only screen and (max-width: 800px){
+    .accordion-subtitle {
+        width: 100%;
+        color: var(--clr-new-text);
+    }
+}
+
 .accordion {
     /* border: 1px solid var(--border); */
     border: 2px solid var(--clr-card-border);
@@ -18,6 +31,14 @@
 
     cursor: pointer;
     text-align: left;
+}
+
+.accordion-subtitle {
+    color: var(--clr-new-text);
+}
+
+.accordion-techline {
+    width: 100%;
 }
 
 .accordion-text h2 {
@@ -41,7 +62,7 @@
     background-color: var(--clr-new-background);
 
     transition:
-        grid-template-rows 250ms ease;
+        grid-template-rows 100ms ease;
 }
 
 .accordion-content.open {

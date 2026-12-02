@@ -5,7 +5,7 @@ import WBDATACHART from "../../img/Workbox/piechart.png";
 import OAOIDSCAN from "../../img/Workbox/IDSCAN.png";
 import KEYSTONE from "../../img/Workbox/KEYSTONE-CORE.png";
 import { DetailedProject, DetailedProjectSection } from "../../detailedProject";
-import { techAngular, techJava, techMySQL, techIBMDb2, techTypeScript, techPython } from "../../technologies/technologies";
+import { techAngular, techJava, techMySQL, techIBMDb2, techTypeScript, techPython, techSpringboot, techCSharp } from "../../technologies/technologies";
 
 const name = "IMS Integrations*";
 
@@ -16,11 +16,7 @@ const descriptionShort = "I contributed to the development and maintenance of en
 const description = 
 "Professional Software Engineer @ IMS Integrations\n\n" +
 "I contributed to the development and maintenance of enterprise applications supporting credit union operations, including account onboarding, loan processing, financial document generation, and application management.\n\n" +
-"My work covered frontend modernization, backend business logic, REST APIs, database development, and integrations with external services. I also developed internal automation tools that reduced recurring maintenance and simplified complex troubleshooting workflows.";
-
-// "Enterprise fintech platform powering account management, application processing, and document workflows across 150+ credit unions.\n\n" +
-// "I contribute to the design and evolution of high-volume backend systems that handle sensitive financial data, focusing on API development, workflow automation, and system performance. " +
-// "My work spans modernizing legacy architectures, improving reliability, and scaling systems that process millions of transactions and documents monthly.";
+"My work covered legacy software modernization, microservice architecture, backend business logic, REST APIs, database development, and integrations with external services. I also developed internal automation tools that reduced recurring maintenance and simplified complex troubleshooting workflows.";
 
 const modernization = 
 "I served as a key developer in a large-scale modernization initiative, migrating a legacy Struts2-based enterprise platform to AngularJS. " +
@@ -108,14 +104,14 @@ export const IMSI = new Project(
     ],    
     "",
     "https://web.imsintegration.com",
-    [techJava, techAngular, techTypeScript, techMySQL, techPython, techIBMDb2],
+    [techJava, techAngular, techSpringboot, techTypeScript, techCSharp, techMySQL, techPython, techIBMDb2],
     "",
     "Y",
     "Y"
 );
 
 const sectionWorkDescription = new DetailedProjectSection({
-    header: "IMS Integration",
+    header: "IMS Integrations" + " *UNDER MAINTENANCE 11/30/26-12/3/26*",
     paragraph: description
 });
 
@@ -126,7 +122,7 @@ const sectionWorkboxSecureMessaging = new DetailedProjectSection({
 });
 const sectionModernization  = new DetailedProjectSection({
     header: "Enterprise Systems & Legacy Modernization",
-    subtitle: 'Migrated a legacy enterprise platform to modern technologies while preserving client workflows and expanding system capabilities.',
+    subtitle: 'Contributed to modernizing legacy Struts2 applications into decoupled Angular applications while preserving existing financial workflows and backend functionality.',
     image: WBLANDINGPAGE,
     imgType: "L",
     paragraph: modernization,
@@ -134,6 +130,39 @@ const sectionModernization  = new DetailedProjectSection({
         sectionWorkboxSecureMessaging,
     ],
 });
+
+const sectionBackend = new DetailedProjectSection({
+    header: "Backend Systems & Financial Workflows",
+    subtitle: "Extended Java backend functionality, REST APIs, and database operations supporting loan processing, financial document generation, and client-specific workflows.",
+    image: WBDATACHART,
+    imgType: "S",
+    paragraph: "",
+    subsections: [
+        ""
+    ],
+})
+
+const sectionIntegrations = new DetailedProjectSection({
+    header: "Integrations & Application Workflows",
+    subtitle: "Integrated external identity verification services into existing applications, including backend validation, configuration, and desktop-to-mobile workflows.",
+    image: OAOIDSCAN,
+    imgType: "P",
+    paragraph: "",
+    subsections: [
+        ""
+    ],
+})
+
+const sectionAutomation = new DetailedProjectSection({
+    header: "Automation & Engineering Tools",
+    subtitle: "Developed Python automation for certificate management, database investigations, and synchronization between business systems.",
+    image: "",
+    imgType: "",
+    paragraph: "",
+    subsections: [
+        ""
+    ],
+})
 
 const additionalReportingSubSection = new DetailedProjectSection({
     header: "Additional Reporting Initiatives",
@@ -170,17 +199,17 @@ const sectionSecurity = new DetailedProjectSection({
     ],
 });
 
-export const IMSIDetailed = new DetailedProject({
-    id: 1001,
-    name: name,
-    mainImg: IMSILOGO,
-    introduction: sectionWorkDescription,
-    sections:  [
-        sectionModernization,
-        sectionDataVisualization,
-        sectionSecurity,
-    ],
-});
+// export const IMSIDetailed = new DetailedProject({
+//     id: 1001,
+//     name: name,
+//     mainImg: IMSILOGO,
+//     introduction: sectionWorkDescription,
+//     sections:  [
+//         sectionModernization,
+//         sectionDataVisualization,
+//         sectionSecurity,
+//     ],
+// });
 
 function secureMessagingDiagram() {
     return (
@@ -263,3 +292,163 @@ function secureMessagingDiagram() {
         </div>
     );
 }
+
+
+// 
+// 
+// 
+// 
+// 
+// 
+// 
+// 
+// 
+// 
+
+
+// Maintenance Paragraph
+const maintenanceP = "UNDER MAINTENANCE: Content is currently being rewritten. \nSection details will be available: \n12/3/2026"
+
+
+// 1
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionEAMM  = new DetailedProjectSection({
+    header: "Enterprise Application Modernization & Microservices",
+    techLine: 'Java · Spring Boot · Angular · TypeScript · REST APIs · AWS',
+    subtitle: 'Legacy Struts2 modernization, decoupled Angular applications, Spring Boot services, backend functionality migration, and contributions to the broader application modernization effort.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 2
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionSDJI  = new DetailedProjectSection({
+    header: "Salesforce Development & Jira Integration",
+    techLine: 'Salesforce · Apex · LWC · SOQL · Flows · Jira APIs · Python',
+    subtitle: 'Salesforce application functionality, ticket lifecycle workflows, Jira integration, scheduled synchronization, and timestamp-based data consistency.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 3
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionAIET  = new DetailedProjectSection({
+    header: "Automation & Internal Engineering Tools",
+    techLine: 'Python · Bash · SQL · MySQL · Remote Server Operations',
+    subtitle: 'SSL certificate lifecycle automation, reusable SQL investigation tools, dynamic query generation, and operational troubleshooting automation.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 4
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionBD  = new DetailedProjectSection({
+    header: "Backend Development & Financial Business Logic",
+    techLine: 'Java · MySQL · SQL · REST APIs · Business Logic',
+    subtitle: 'Loan extensions, deferments, eligibility decisions, member-data processing, and implementation of financial business requirements within existing applications.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 5
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionDPR  = new DetailedProjectSection({
+    header: "Financial Document Processing & Reporting",
+    techLine: 'Java · MySQL · IBM Db2 · Jaspersoft · REST APIs',
+    subtitle: 'Make A Statement, ePresentment, client-specific processing workflows, statement generation, tax documents, troubleshooting, and notification-routing APIs.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 6
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionTPI  = new DetailedProjectSection({
+    header: "Third-Party Integrations & Identity Verification",
+    techLine: 'IDology · JavaScript · SQL · API Integration · Cross-Device Workflows',
+    subtitle: 'Identity verification, database configuration, backend validation, client-specific integration rules, and desktop-to-mobile application handoffs.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// 7
+// const sectionWorkboxSecureMessaging = new DetailedProjectSection({
+//     header: "Workbox Secure Messaging Integration",
+//     paragraph: secureMessaging,
+//     diagrams: [secureMessagingDiagram],
+// });
+const sectionTDP  = new DetailedProjectSection({
+    header: "Testing & Development Practices",
+    techLine: 'API Testing · Angular Testing · CI/CD · Git · Claude Code',
+    subtitle: 'Backend/API test coverage, Angular tests, edge-case investigation, failure analysis, and contributions within existing CI/CD workflows.',
+    image: WBLANDINGPAGE,
+    imgType: "L",
+    paragraph: maintenanceP,
+    // subsections: [
+    //     sectionWorkboxSecureMessaging,
+    // ],
+});
+
+// Detailed Completed Project
+export const IMSIDetailed = new DetailedProject({
+    id: 1001,
+    name: name,
+    mainImg: IMSILOGO,
+    introduction: sectionWorkDescription,
+    sections:  [
+        sectionEAMM,
+        sectionSDJI,
+        sectionAIET,
+        sectionBD,
+        sectionDPR,
+        sectionTPI,
+        sectionTDP
+    ],
+});

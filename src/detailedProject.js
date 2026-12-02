@@ -1,6 +1,7 @@
 export class DetailedProjectSection {
-    constructor({ header, subtitle='', image = '', imgType = '', paragraph, subsections = [], diagrams = []}) {
+    constructor({ header, techLine='', subtitle='', image = '', imgType = '', paragraph, subsections = [], diagrams = []}) {
         this.header = header;
+        this.techLine = techLine;
         this.subtitle = subtitle;
         this.image = {  
             src: image,

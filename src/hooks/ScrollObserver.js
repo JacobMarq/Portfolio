@@ -4,6 +4,7 @@ export function useScrollSpy(ids, onSectionChange) {
   const isManualScrolling = useRef(false);
   const currentActiveId = useRef("");
   const observerRef = useRef(null);
+  const sectionIds = ["home", "work", "contact"];
 
   // Wrap this in useCallback so it's stable if passed to memoized components
   const scrollToSection = useCallback((id) => {
@@ -17,8 +18,10 @@ export function useScrollSpy(ids, onSectionChange) {
     if (id === "home") {
       window.history.replaceState(null, "", "");
       window.scrollTo({ top: 0, behavior: "smooth" });
-    } else {
+    } else if (sectionIds.includes(id)) {
       window.history.replaceState(null, "", `#${id}`);
+      element.scrollIntoView({ behavior: 'smooth' });
+    } else {
       element.scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -41,9 +44,6 @@ export function useScrollSpy(ids, onSectionChange) {
       isManualScrolling.current = false;
     }, 500);
   }, [onSectionChange]);
-
-
-  // NEW CODENOEEWENBAOIFNBW
 
   const createObserver = useCallback(() => {
     if (observerRef.current) {

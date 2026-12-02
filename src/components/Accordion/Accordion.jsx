@@ -3,6 +3,7 @@ import { useState } from "react";
 
 export default function Accordion({
     title,
+    techLine,
     subtitle,
     isOpen,
     returnPointer,
@@ -11,24 +12,30 @@ export default function Accordion({
 }) {
     const handleAccordionButton = (e) => {
         onToggle();
-        const element = document.getElementById(returnPointer);
-        if (!element) return;
+        
+        setTimeout(() => {
+            const element = document.getElementById(returnPointer);
+            if (!element) return;
 
-        element.scrollIntoView({ behavior: 'smooth' });
+            element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 100);
     }
 
     return (
-        <div id={title} className={`accordion ${isOpen ? "open" : ""}`}>
+        <div className={`accordion ${isOpen ? "open" : ""}`}>
             <button
+                id={title}
                 className="accordion-header"
                 onClick={handleAccordionButton}
                 aria-expanded={isOpen}
             >
                 <div className="accordion-text">
                     <h2>{title}</h2>
-
+                    {techLine && (
+                        <p className="accordion-techline">{techLine}</p>
+                    )}
                     {subtitle && (
-                        <p>{subtitle}</p>
+                        <p className="accordion-subtitle">{subtitle}</p>
                     )}
                 </div>
 

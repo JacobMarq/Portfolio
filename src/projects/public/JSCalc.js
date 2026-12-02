@@ -6,9 +6,9 @@ const name = "Pratt Parser/AST Calculator";
 const appType = "Single-Page Web Application";
 const descriptionShort = "Calulator built using tokenized inputs and a Pratt Parser + AST to handle complex equations. Includes an expanded feature set to traditional calulator projects, such as history, memory, and keyboard functionality.";
 const description = 
-"Expanded on the common calculator app by tokenizing input and utilizing the Pratt Parser algorithm with ASTs to handle layered mathematical equations." +
-"featuring history/memory functionality " +
-"and keyboard inputs.";
+"Created and expanded on the basic calculator app by tokenizing inputs and utilizing the Pratt Parser algorithm with ASTs to handle layered mathematical equations.\n\n" +
+"- UX is inspired by the Windows Calculator.\n\n" +
+"- Features history and memory functionality and keyboard inputs.";
 
 const JSCALC = new Project(
     4,

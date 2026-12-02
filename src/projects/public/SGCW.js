@@ -3,7 +3,8 @@ import PicOne from '../../img/SGCW/StainedGlassCW1.png';
 import PicTwo from '../../img/SGCW/StainedGlassCW2.png';
 import PicThree from '../../img/SGCW/StainedGlassCW3.png';
 import PicFour from '../../img/SGCW/StainedGlassCW4.png';
-import { techJavaScript, techHTML, techCSS, techReact, techAdobeIllustrator } from "../../technologies/technologies";
+// import { techJavaScript, techHTML, techCSS, techReact, techAdobeIllustrator } from "../../technologies/technologies";
+import { techJavaScript, techHTML, techCSS, techReact } from "../../technologies/technologies";
 
 const name = "Stained Glass Curiel Windows";
 const appType = "Lead Generation Website";
@@ -30,7 +31,7 @@ const SGCW = new Project(
     "",
     // "https://github.com/JacobMarq/stained-glass-cw",
     // "https://jacobmarq.github.io/stained-glass-cw/",
-    [techReact, techAdobeIllustrator, techJavaScript, techHTML, techCSS],
+    [techReact, techJavaScript, techHTML, techCSS],
     "",
     "N",
     "Y"

@@ -70,7 +70,7 @@ export const BENEV = new Project(
         {id: "three", url: REALTIMECHAT},
         {id: "four", url: BENEVVPAYMENTS}],
     "",
-    "",
+    "https://smarttwigs.com",
     [techExpo, techPHP, techLaravel, techReactNative, techTypeScript, techReact, techMySQL],
     BENEVVMAINMOBILE,
     "N",
@@ -78,7 +78,7 @@ export const BENEV = new Project(
 );
 
 const section1 = new DetailedProjectSection({
-    header: "What is BENEVV?",
+    header: "Smarttwigs",
     subtitle: '',
     image: BENEVVMOBILE,
     imgType: "S",
