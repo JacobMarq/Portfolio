@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Portfolio/static/css/main.ef708134.css",
-    "main.js": "/Portfolio/static/js/main.ea2dc37b.js",
+    "main.css": "/Portfolio/static/css/main.a3b54031.css",
+    "main.js": "/Portfolio/static/js/main.5d4b6e7f.js",
     "static/js/453.c69f1bde.chunk.js": "/Portfolio/static/js/453.c69f1bde.chunk.js",
     "static/media/article-show.png": "/Portfolio/static/media/article-show.c785ea41228edd8d9405.png",
     "static/media/StainedGlassCW1.png": "/Portfolio/static/media/StainedGlassCW1.fa4f128ed949396ba03d.png",
@@ -37,13 +37,14 @@
     "static/media/Tree2.png": "/Portfolio/static/media/Tree2.d03b8ab8945c23720f67.png",
     "static/media/BenevvMainMobile.png": "/Portfolio/static/media/BenevvMainMobile.152134cd3a33942383d0.png",
     "static/media/eras-itc-demi.ttf": "/Portfolio/static/media/eras-itc-demi.8522883fd0e0970eec04.ttf",
+    "static/media/springboot.png": "/Portfolio/static/media/springboot.9f0c5b0b231f94d5f109.png",
     "static/media/StainedGlassCW4.png": "/Portfolio/static/media/StainedGlassCW4.6a084f467abc61f33574.png",
     "static/media/DonationPaymentCard.png": "/Portfolio/static/media/DonationPaymentCard.a004ee43860f4b581447.png",
     "static/media/IMSI-Logo.png": "/Portfolio/static/media/IMSI-Logo.30d166e9ae987e011ad1.png",
-    "static/media/netlify.png": "/Portfolio/static/media/netlify.43d3dd945345e1ace336.png",
     "static/media/DonationMain.png": "/Portfolio/static/media/DonationMain.1b8ef12decb89ee963a6.png",
     "static/media/mysql.png": "/Portfolio/static/media/mysql.4ed33b79b743a58d0a6d.png",
     "static/media/python.png": "/Portfolio/static/media/python.229582141a0fe0ce381f.png",
+    "static/media/csharp.png": "/Portfolio/static/media/csharp.bf27b3c1b8f70c695cc9.png",
     "static/media/piechart.png": "/Portfolio/static/media/piechart.f8a34b0a98223c26628c.png",
     "static/media/RealTimeChatMobile.png": "/Portfolio/static/media/RealTimeChatMobile.a20b95837aab08ab70be.png",
     "static/media/java.png": "/Portfolio/static/media/java.151737a9fe5ca51e6c4e.png",
@@ -57,12 +58,12 @@
     "static/media/down-chevron-svgrepo-com (1).svg": "/Portfolio/static/media/down-chevron-svgrepo-com (1).77a025f01e248936131e4b58339fc08f.svg",
     "index.html": "/Portfolio/index.html",
     "static/media/down-chevron-svgrepo-com.svg": "/Portfolio/static/media/down-chevron-svgrepo-com.8b440f1acbd2ccaabe7ad6e40fe95166.svg",
-    "main.ef708134.css.map": "/Portfolio/static/css/main.ef708134.css.map",
-    "main.ea2dc37b.js.map": "/Portfolio/static/js/main.ea2dc37b.js.map",
+    "main.a3b54031.css.map": "/Portfolio/static/css/main.a3b54031.css.map",
+    "main.5d4b6e7f.js.map": "/Portfolio/static/js/main.5d4b6e7f.js.map",
     "453.c69f1bde.chunk.js.map": "/Portfolio/static/js/453.c69f1bde.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ef708134.css",
-    "static/js/main.ea2dc37b.js"
+    "static/css/main.a3b54031.css",
+    "static/js/main.5d4b6e7f.js"
   ]
 }
