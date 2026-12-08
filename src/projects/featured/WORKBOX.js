@@ -111,7 +111,7 @@ export const IMSI = new Project(
 );
 
 const sectionWorkDescription = new DetailedProjectSection({
-    header: "IMS Integrations" + " *UNDER MAINTENANCE 11/30/26-12/3/26*",
+    header: "IMS Integrations" + " *UNDER MAINTENANCE 11/30/26-12/10/26*",
     paragraph: description
 });
 
@@ -307,7 +307,7 @@ function secureMessagingDiagram() {
 
 
 // Maintenance Paragraph
-const maintenanceP = "UNDER MAINTENANCE: Content is currently being rewritten. \nSection details will be available: \n12/3/2026"
+const maintenanceP = "UNDER MAINTENANCE: Content is currently being rewritten. \nSection details will be available: \n12/10/2026"
 
 
 // 1
