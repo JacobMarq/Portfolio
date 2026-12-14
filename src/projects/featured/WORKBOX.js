@@ -111,7 +111,7 @@ export const IMSI = new Project(
 );
 
 const sectionWorkDescription = new DetailedProjectSection({
-    header: "IMS Integrations" + " *UNDER MAINTENANCE 11/30/26-12/10/26*",
+    header: "IMS Integrations",
     paragraph: description
 });
 
@@ -307,7 +307,7 @@ function secureMessagingDiagram() {
 
 
 // Maintenance Paragraph
-const maintenanceP = "UNDER MAINTENANCE: Content is currently being rewritten. \nSection details will be available: \n12/10/2026"
+const maintenanceP = "Content is currently being rewritten. \nSection details will be available: \n12/15/2026"
 
 
 // 1
@@ -316,6 +316,8 @@ const maintenanceP = "UNDER MAINTENANCE: Content is currently being rewritten. \
 //     paragraph: secureMessaging,
 //     diagrams: [secureMessagingDiagram],
 // });
+const pEAMM = ""
+
 const sectionEAMM  = new DetailedProjectSection({
     header: "Enterprise Application Modernization & Microservices",
     techLine: 'Java · Spring Boot · Angular · TypeScript · REST APIs · AWS',
