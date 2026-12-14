@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Portfolio/static/css/main.a3b54031.css",
-    "main.js": "/Portfolio/static/js/main.63923d41.js",
+    "main.js": "/Portfolio/static/js/main.8d5edce7.js",
     "static/js/453.c69f1bde.chunk.js": "/Portfolio/static/js/453.c69f1bde.chunk.js",
     "static/media/article-show.png": "/Portfolio/static/media/article-show.c785ea41228edd8d9405.png",
     "static/media/StainedGlassCW1.png": "/Portfolio/static/media/StainedGlassCW1.fa4f128ed949396ba03d.png",
@@ -11,6 +11,7 @@
     "static/media/StainedGlassCW3.png": "/Portfolio/static/media/StainedGlassCW3.4906f127c422119c868d.png",
     "static/media/user-profile.png": "/Portfolio/static/media/user-profile.2a3cff55b1f26324baee.png",
     "static/media/StainedGlassCW2.png": "/Portfolio/static/media/StainedGlassCW2.ee30081eece2879f7bb3.png",
+    "static/media/Jacob_Marquez_Resume.pdf": "/Portfolio/static/media/Jacob_Marquez_Resume.97ada41847275dc41c0f.pdf",
     "static/media/BENEVVMOBILE.png": "/Portfolio/static/media/BENEVVMOBILE.216e4245cf66520de36e.png",
     "static/media/responsive.png": "/Portfolio/static/media/responsive.5260118d520400ce40da.png",
     "static/media/Round.png": "/Portfolio/static/media/Round.17bc8e01ed67fb5b100f.png",
@@ -20,7 +21,6 @@
     "static/media/OrganizationHome.png": "/Portfolio/static/media/OrganizationHome.585085bb7c5dd72241c3.png",
     "static/media/Beauty.ttf": "/Portfolio/static/media/Beauty.17efd45acf38dcea2253.ttf",
     "static/media/Lemon.ttf": "/Portfolio/static/media/Lemon.2bf6b5276aabe7e19e82.ttf",
-    "static/media/Jacob_Marquez_Resume.pdf": "/Portfolio/static/media/Jacob_Marquez_Resume.4c3193f05a2d0f4acd84.pdf",
     "static/media/analytics.png": "/Portfolio/static/media/analytics.698018c8c223ed66aed5.png",
     "static/media/IDSCAN.png": "/Portfolio/static/media/IDSCAN.c394d8e2d835938b6ae0.png",
     "static/media/BenevvPayments.png": "/Portfolio/static/media/BenevvPayments.fc143e74bf2e61064ce7.png",
@@ -59,11 +59,11 @@
     "index.html": "/Portfolio/index.html",
     "static/media/down-chevron-svgrepo-com.svg": "/Portfolio/static/media/down-chevron-svgrepo-com.8b440f1acbd2ccaabe7ad6e40fe95166.svg",
     "main.a3b54031.css.map": "/Portfolio/static/css/main.a3b54031.css.map",
-    "main.63923d41.js.map": "/Portfolio/static/js/main.63923d41.js.map",
+    "main.8d5edce7.js.map": "/Portfolio/static/js/main.8d5edce7.js.map",
     "453.c69f1bde.chunk.js.map": "/Portfolio/static/js/453.c69f1bde.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a3b54031.css",
-    "static/js/main.63923d41.js"
+    "static/js/main.8d5edce7.js"
   ]
 }
