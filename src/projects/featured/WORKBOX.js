@@ -428,7 +428,7 @@ const sectionTPI  = new DetailedProjectSection({
 // });
 const sectionTDP  = new DetailedProjectSection({
     header: "Testing & Development Practices",
-    techLine: 'API Testing · Angular Testing · CI/CD · Git · Claude Code',
+    techLine: 'API Testing · Angular Testing · CI/CD · Git · Claude Code · Agentic',
     subtitle: 'Backend/API test coverage, Angular tests, edge-case investigation, failure analysis, and contributions within existing CI/CD workflows.',
     image: WBLANDINGPAGE,
     imgType: "L",

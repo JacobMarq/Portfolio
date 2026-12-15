@@ -18,7 +18,7 @@ const appType = "BENEVV Web & Mobile · Social Platform";
 const descriptionShort = "Social platform built to support community and corporate events, programs, and social campaigns.";
 
 const description = 
-"Professional Junior Engineer @ Smarttwigs\n\n" +
+"Professional Software Engineer @ Smarttwigs\n\n" +
 "Owned by SmartTwigs, BENEVV is a social platform meant for sharing and " +
 "supporting community/organization campaigns, programs, and events. ";
 
